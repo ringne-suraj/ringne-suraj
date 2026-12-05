@@ -47,4 +47,4 @@ I am a **Business Analyst** with a strong foundation in **Banking, Financial Ser
 ### 🌱 Career Objective
 Looking for **Business Analyst, Junior Business Analyst, or MIS/Operations Analyst** roles in **BFSI, NBFCs, FinTech, and Consulting** where I can bridge business stakeholders, technology teams, and data insights.
 
-📫 **Connect with me on LinkedIn:** [https://linkedin.com](https://linkedin.com)
+📫 **Connect with me on LinkedIn:** : www.linkedin.com/in/suraj-ringne
